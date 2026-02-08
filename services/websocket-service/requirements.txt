@@ -1,0 +1,4 @@
+# Placeholder requirements for websocket-service
+fastapi
+uvicorn[standard]
+websockets

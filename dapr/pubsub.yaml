@@ -1,0 +1,26 @@
+apiVersion: dapr.io/v1alpha1
+kind: Component
+metadata:
+  name: pubsub-kafka
+  namespace: default
+spec:
+  type: pubsub.kafka
+  version: v1
+  metadata:
+  - name: brokers
+    value: "kafka:9092" # Replace with your Kafka service DNS in Minikube if different
+  - name: consumerGroup
+    value: "dapr-consumer-group"
+  - name: authRequired
+    value: "false"
+  - name: enableTLS
+    value: "false"
+
+  # If your Kafka requires SASL/SSL, add additional metadata items:
+  # - name: saslUsername
+  #   value: "<username>"
+  # - name: saslPassword
+  #   secretKeyRef:
+  #     name: kafka-secrets
+  #     key: password
+

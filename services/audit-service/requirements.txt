@@ -1,0 +1,4 @@
+# Placeholder requirements for audit-service
+fastapi
+uvicorn[standard]
+sqlalchemy

@@ -1,0 +1,4 @@
+# Placeholder for self-hosted Kafka/Redpanda cluster manifest
+apiVersion: v1
+kind: List
+items: []

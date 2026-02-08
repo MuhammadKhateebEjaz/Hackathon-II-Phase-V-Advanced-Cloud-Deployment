@@ -1,0 +1,19 @@
+apiVersion: dapr.io/v1alpha1
+kind: Component
+metadata:
+  name: scheduler
+  namespace: default
+spec:
+  type: bindings.cron
+  version: v1
+  metadata: []
+
+  # The cron binding is used to invoke an app endpoint on a schedule.
+  # To create schedules, add component instances with a `schedule` metadata item.
+  # Example usage (in a separate component file):
+  # metadata:
+  # - name: schedule
+  #   value: "@every 1m"
+  # - name: name
+  #   value: "my-cron"
+

@@ -1,0 +1,61 @@
+Hackathon-II-Phase-V/
+│
+├── frontend/                     # Next.js UI (same style)
+│
+├── services/                     # All backend microservices
+│   │
+│   ├── api-gateway/              # Main FastAPI (current backend)
+│   │   ├── app/
+│   │   ├── Dockerfile
+│   │   └── requirements.txt
+│   │
+│   ├── notification-service/     # Sends email/push reminders
+│   │   ├── app/
+│   │   ├── Dockerfile
+│   │   └── requirements.txt
+│   │
+│   ├── recurring-service/        # Creates next recurring task
+│   │   ├── app/
+│   │   ├── Dockerfile
+│   │   └── requirements.txt
+│   │
+│   ├── audit-service/            # Stores history/logs
+│   │   ├── app/
+│   │   ├── Dockerfile
+│   │   └── requirements.txt
+│   │
+│   └── websocket-service/        # Real time updates
+│       ├── app/
+│       ├── Dockerfile
+│       └── requirements.txt
+│
+├── dapr/                         # Dapr component configs
+│   │
+│   ├── pubsub.yaml               # Kafka / Redpanda
+│   ├── statestore.yaml           # Postgres / Neon
+│   ├── scheduler.yaml            # Jobs / reminders
+│   └── secretstore.yaml
+│
+├── kafka/                        # If self-hosted
+│   └── kafka-cluster.yaml
+│
+├── helm/                         # Kubernetes deployment
+│   ├── frontend/
+│   ├── api-gateway/
+│   ├── notification/
+│   ├── recurring/
+│   ├── audit/
+│   └── websocket/
+│
+├── specs/                        # Spec driven dev
+│   ├── speckit.specify
+│   ├── speckit.plan
+│   └── speckit.tasks
+│
+├── .github/
+│   └── workflows/
+│       └── deploy.yml            # CI/CD
+│
+├── AGENTS.md
+├── CLAUDE.md
+└── README.md

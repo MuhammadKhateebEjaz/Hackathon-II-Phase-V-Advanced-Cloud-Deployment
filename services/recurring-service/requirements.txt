@@ -1,0 +1,4 @@
+# Placeholder requirements for recurring-service
+fastapi
+uvicorn[standard]
+psycopg[binary]

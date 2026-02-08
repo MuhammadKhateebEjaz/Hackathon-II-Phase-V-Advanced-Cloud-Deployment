@@ -1,0 +1,19 @@
+apiVersion: dapr.io/v1alpha1
+kind: Component
+metadata:
+  name: statestore-postgres
+  namespace: default
+spec:
+  type: state.postgresql
+  version: v1
+  metadata:
+  - name: connectionString
+    # Example connection string for Postgres in Minikube. Replace host/user/password/dbname as needed
+    value: "host=postgres.default.svc.cluster.local port=5432 user=dapruser password=daprpass dbname=dapr sslmode=disable"
+
+  # Recommended: store sensitive values as Kubernetes Secrets and reference them using secretKeyRef:
+  # - name: connectionString
+  #   secretKeyRef:
+  #     name: postgres-connection
+  #     key: connectionString
+
